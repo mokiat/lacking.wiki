@@ -12,3 +12,6 @@ The following articles and videos are a good place to start. Preferably, check t
 
 ### Constraint Optimization
 
+```math
+\sqrt{3}
+```
