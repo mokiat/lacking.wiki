@@ -2,9 +2,11 @@ The following is a table of first order derivatives.
 
 | Description | Derivative | Result |
 | ----------- | ---------- | ------ |
-| Constant | $c$ | $0$ |
+| Constant | $c'$ | $0$ |
 | Variable | $x'$  | $1$ |
 | Scaled variable | $(cx)'$ | $cx'$ |
+| Sum | $(x+y)'$ | $x' + y'$ |
+| Product | $(xy)'$ | $xy'+x'y$ |
 | Power | $(x^y)'$ | $yx^{y-1}$ |
 | Square root | $\sqrt{x}'$ | $\frac{1}{2\sqrt{x}}$ |
 | Chained functions | $f(g(x))'$ | $f'(g(x))g'(x)$ |
