@@ -1,4 +1,4 @@
-The following is a table of first derivatives that often used to derive other derivatives.
+The following is a table of first order derivatives.
 
 | Description | Derivative | Result |
 | ----------- | ---------- | ------ |
@@ -9,4 +9,4 @@ The following is a table of first derivatives that often used to derive other de
 | Square root | $\sqrt{x}'$ | $\frac{1}{2\sqrt{x}}$ |
 | Chained functions | $f(g(x))'$ | $f'(g(x))g'(x)$ |
 | Vector square length | $(\vec{v}.\vec{v})'$ | $2\vec{v}\vec{v}'$ |
-| Vector length | $$ | $$ |
+| Vector length | $\|\vec{v}\|'$ | $\hat{v}\vec{v}'$ |
